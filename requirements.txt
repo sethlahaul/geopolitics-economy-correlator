@@ -1,0 +1,8 @@
+streamlit
+pandas
+plotly
+yfinance
+duckduckgo_search
+requests
+google-generativeai
+python-dotenv
